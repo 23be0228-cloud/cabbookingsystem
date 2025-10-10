@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ola Registration</title>
+    <h1>REGISTRATION</h1>
+</head>
+<body>
+<form action="" method="POST" novalidate>
+    {% csrf_token %}
+    {{form.as_p}}
+    <input type="submit" value="submit">
+
+</form>
+<link rel="stylesheet" href="/static/css/style.css">
+<p>go to <a href="fourth">contact page</a></p>
+
+</body>
+</html>

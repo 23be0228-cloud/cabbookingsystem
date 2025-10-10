@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <h1>CONTACT FOR OLA CAB'S</h1>
+    <table border="1">
+        <tr><td>id</td>
+            <td>name</td>
+            <td>post</td>
+            <td>contact_no</td>
+        </tr>
+        {% for x in jkinterns %}
+        <tr>
+            <td>{{x.id}}</td>
+            <td>{{x.name}}</td>
+            <td>{{x.post}}</td>
+            <td>{{x.contact_no}}</td>
+        </tr>
+        {% endfor %}
+   </table>
+</head>
+<body>
+<link rel="stylesheet" href="/static/css/style.css">
+
+</body>
+<p>go to <a href="eight">ride details page</a></p>
+</html>

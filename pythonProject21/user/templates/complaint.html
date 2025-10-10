@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h1>COMPLAINT FORM
+     DON'T WORRY IF YOU HAVE IN TROUBLE WE WILL HELP YOU!</h1>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<form action="" method="POST" novalidate>
+    {% csrf_token %}
+    {{form1.as_p}}
+    <input type="submit" value="send query">
+
+</form>
+<body>
+<p>go to <a href="index">home page</a></p>
+<link rel="stylesheet" href="/static/css/style.css">
+</body>
+
+</html>
